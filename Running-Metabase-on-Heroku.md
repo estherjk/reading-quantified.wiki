@@ -19,3 +19,7 @@ When connected to the database:
 TRUNCATE query_execution;
 TRUNCATE task_history;
 ```
+
+## References
+
+* [Running Metabase on Heroku](https://www.metabase.com/docs/latest/operations-guide/running-metabase-on-heroku.html)
